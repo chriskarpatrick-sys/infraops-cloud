@@ -50,8 +50,5 @@ monitoring and service management platform.
 
 ## 6. Development Approach
 
-The application will initially be developed locally
-using a modular monolithic architecture.
-
-Cloud deployment and advanced integrations will
+The application will initially be developed locally by using a modular monolithic architecture. Cloud deployment and advanced integrations will
 be introduced in later development phases.
