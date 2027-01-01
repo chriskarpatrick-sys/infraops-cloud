@@ -1,5 +1,5 @@
 
-# InfraOps Cloud — Project Requirements
+# InfraOps Cloud Project Requirements
 
 ## 1. Project Overview
 
